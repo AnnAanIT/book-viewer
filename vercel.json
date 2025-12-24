@@ -1,6 +1,0 @@
-{
-  "routes": [
-    { "src": "/", "dest": "/src/pages/index.html" },
-    { "src": "/reader.html", "dest": "/src/pages/reader.html" }
-  ]
-}
