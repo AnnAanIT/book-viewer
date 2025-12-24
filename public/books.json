@@ -1,0 +1,16 @@
+{
+  "books": [
+    {
+      "id": "dekiru-shoukyu1",
+      "title": "Dekiru Shokyu 1",
+      "cover": "https://pub-64b276ffa93e4a39be5bbe54caf51b15.r2.dev/dekiru-shoukyu1/page-001.webp",
+      "manifest": "https://pub-64b276ffa93e4a39be5bbe54caf51b15.r2.dev/dekiru-shoukyu1/manifest.json"
+    },
+    {
+      "id": "dekiru-chukyu",
+      "title": "Dekiru Chukyu",
+      "cover": "https://pub-64b276ffa93e4a39be5bbe54caf51b15.r2.dev/dekiru-chukyu/page-001.webp",
+      "manifest": "https://pub-64b276ffa93e4a39be5bbe54caf51b15.r2.dev/dekiru-chukyu/manifest.json"
+    }
+  ]
+}

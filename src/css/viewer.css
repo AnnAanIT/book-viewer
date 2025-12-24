@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  background: #111;
+  color: #eee;
+  font-family: system-ui, sans-serif;
+}
+
+.title {
+  text-align: center;
+}
+
+.library {
+  max-width: 900px;
+  margin: auto;
+  padding: 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 16px;
+}
+
+.book-card {
+  background: #222;
+  padding: 12px;
+  cursor: pointer;
+}
+
+.book-card img {
+  width: 100%;
+}
+
+.book-title {
+  margin-top: 8px;
+  text-align: center;
+}
+
+.viewer.spread {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.page {
+  max-width: 100%;
+}
+
+.toolbar {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+}
